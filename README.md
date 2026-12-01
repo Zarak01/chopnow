@@ -97,6 +97,14 @@ The build output is generated in `dist/`. Opening the source `index.html` direct
 
 This project is a **demonstration**, not an operational delivery service. Restaurants and menu items are fictional. Checkout does **not** charge a card or contact a payment gateway. Order tracking is simulated; no actual restaurant order or delivery occurs. There is no production backend, user authentication, or shared database. Local data belongs to the browser/device used. Food images are loaded from Unsplash and require internet connectivity.
 
+## Image credits
+
+Food and restaurant photographs are sourced from [Unsplash](https://unsplash.com/). Thank you to the photographers and contributors whose work is used in this demonstration.
+
+The image URLs used in the application are listed in [`src/data/foods.js`](src/data/foods.js) and [`src/data/restaurants.js`](src/data/restaurants.js). Individual photographer names have not been verified, so no photographer-specific attribution is claimed here.
+
+Images remain the property of their respective creators and are subject to the [Unsplash License](https://unsplash.com/license). Attribution is appreciated under that license.
+
 ## Development process
 
 ChopNow was developed through an iterative workflow involving requirements planning, component-based implementation, interface refinement, and deployment.
