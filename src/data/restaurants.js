@@ -1,0 +1,9 @@
+export const restaurants = [
+  { id: 'lagos-kitchen', name: 'Lagos Kitchen', cuisine: 'Nigerian Classics', rating: 4.9, deliveryTime: '25–35 min', deliveryFee: 900, description: 'Comforting Nigerian favourites made with care.', image: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1000&auto=format&fit=crop&q=85', featured: true },
+  { id: 'burger-yard', name: 'Burger Yard', cuisine: 'Burgers & Fries', rating: 4.8, deliveryTime: '20–30 min', deliveryFee: 750, description: 'Juicy burgers, loaded fries and satisfying bites.', image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000&auto=format&fit=crop&q=85' },
+  { id: 'pizza-house', name: 'Pizza House', cuisine: 'Pizza & Italian', rating: 4.7, deliveryTime: '30–45 min', deliveryFee: 1100, description: 'Freshly baked pizzas with delicious toppings.', image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000&auto=format&fit=crop&q=85' },
+  { id: 'grill-republic', name: 'Grill Republic', cuisine: 'Chicken & Grills', rating: 4.8, deliveryTime: '25–40 min', deliveryFee: 850, description: 'Smoky grilled chicken and bold flavours.', image: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=1000&auto=format&fit=crop&q=85' },
+  { id: 'wrap-corner', name: 'Wrap Corner', cuisine: 'Shawarma & Wraps', rating: 4.6, deliveryTime: '20–35 min', deliveryFee: 700, description: 'Fresh wraps, shawarma and quick bites.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?w=1000&auto=format&fit=crop&q=85' },
+  { id: 'sweet-spot', name: 'Sweet Spot', cuisine: 'Desserts & Drinks', rating: 4.9, deliveryTime: '15–30 min', deliveryFee: 650, description: 'Sweet treats, chilled drinks and little celebrations.', image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1000&auto=format&fit=crop&q=85' }
+];
+export const getRestaurant = (id) => restaurants.find((restaurant) => restaurant.id === id);
