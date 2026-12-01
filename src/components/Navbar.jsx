@@ -1,6 +1,7 @@
 import { Link, NavLink } from 'react-router-dom';
 import { Menu, ShoppingBag, X } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 
 export default function Navbar() {
