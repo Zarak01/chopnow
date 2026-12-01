@@ -31,7 +31,7 @@ export default function FoodModal({ food, onClose }) {
     };
     document.addEventListener('keydown', onKeyDown);
     return () => { document.removeEventListener('keydown', onKeyDown); previousFocus?.focus?.(); };
-  }, [food, onClose]);
+  }, [food]);
 
   if (!food) return null;
   const extraCost = selectedExtras.reduce((sum, item) => sum + item.price, 0);
