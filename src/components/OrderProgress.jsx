@@ -1,0 +1,3 @@
+import { Check, CircleDot } from 'lucide-react';
+import { ORDER_STAGES } from '../utils/currency';
+export default function OrderProgress({ statusIndex }) { return <ol className="order-progress">{ORDER_STAGES.map((stage, index) => <li className={index < statusIndex ? 'completed' : index === statusIndex ? 'current' : ''} key={stage}><span className="progress-marker">{index < statusIndex ? <Check size={17}/> : <CircleDot size={17}/>}</span><span className="progress-label"><strong>{stage}</strong><small>{index < statusIndex ? 'Completed' : index === statusIndex ? 'Current stage' : 'Coming up'}</small></span></li>)}</ol>; }
