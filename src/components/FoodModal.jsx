@@ -9,12 +9,26 @@ export default function FoodModal({ food, onClose }) {
   const [selectedExtras, setSelectedExtras] = useState([]);
   const [instructions, setInstructions] = useState('');
   const { addToCart } = useCart();
+  const dialogRef = useRef(null);
 
   useEffect(() => {
     if (!food) return;
-    const onKeyDown = (event) => { if (event.key === 'Escape') onClose(); };
+    const previousFocus = document.activeElement;
+    const dialog = dialogRef.current;
+    dialog?.querySelector('button')?.focus();
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') onClose();
+      if (event.key === 'Tab' && dialog) {
+        const controls = [...dialog.querySelectorAll('button, input:not([disabled]), textarea, select, a[href]')].filter((element) => element.getClientRects().length);
+        if (!controls.length) return;
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      }
+    };
     document.addEventListener('keydown', onKeyDown);
-    return () => document.removeEventListener('keydown', onKeyDown);
+    return () => { document.removeEventListener('keydown', onKeyDown); previousFocus?.focus?.(); };
   }, [food, onClose]);
 
   if (!food) return null;
