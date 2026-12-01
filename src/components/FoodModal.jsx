@@ -19,7 +19,7 @@ export default function FoodModal({ food, onClose }) {
     const dialog = dialogRef.current;
     dialog?.querySelector('button')?.focus();
     const onKeyDown = (event) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === 'Escape') onCloseRef.current();
       if (event.key === 'Tab' && dialog) {
         const controls = [...dialog.querySelectorAll('button, input:not([disabled]), textarea, select, a[href]')].filter((element) => element.getClientRects().length);
         if (!controls.length) return;
