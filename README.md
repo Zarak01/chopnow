@@ -99,4 +99,8 @@ This project is a **demonstration**, not an operational delivery service. Restau
 
 ## Development process
 
-This application was developed with **AI-assisted coding support**, including Mokel R1, with human-directed requirements and review. AI assistance is acknowledged here for transparency; this README does not claim that every line was manually authored. Reviewers can inspect the repository's source and commit history. The application should be evaluated against the internship's stated requirements and the submitter's demonstrated understanding of its implementation.
+ChopNow was developed through an iterative workflow involving requirements planning, component-based implementation, interface refinement, and deployment.
+
+The development workflow incorporated **Mokel R1** for repository-level implementation and file management, alongside GitHub for version control and Vercel for deployment.
+
+The project is structured to support maintainability, reusable components, and further development.
