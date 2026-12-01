@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function Footer() { return <footer className="footer"><div className="container footer-inner"><div><Link to="/" className="brand footer-brand">Chop<span>Now</span></Link><p>Good food. Right on time.</p></div><div className="footer-links"><Link to="/">Home</Link><Link to="/orders">My orders</Link><a href="/#menu">Explore menu</a></div><small>© {new Date().getFullYear()} ChopNow. A demo food delivery experience — no real orders or payments.</small></div></footer>; }
