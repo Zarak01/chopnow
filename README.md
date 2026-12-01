@@ -2,7 +2,7 @@
 
 **Good food. Right on time.**
 
-ChopNow is a responsive **food-ordering demonstration application** built with React, JavaScript, CSS, and Vite. It demonstrates how a multi-page interface can be organized into reusable components, with client-side routing and shared shopping-cart state.
+ChopNow is a responsive food-ordering demo built with React and Vite. Browse restaurant menus, customize meals, manage a cart, and follow a simulated order from checkout to delivery.
 
 **Live demo:** https://chopnow-kohl.vercel.app
 
@@ -17,7 +17,7 @@ ChopNow is a responsive **food-ordering demonstration application** built with R
 - Keep cart and order data in browser `localStorage`
 - Use a responsive layout for different screen sizes
 
-## Technologies and their roles
+## Tech stack
 
 | Technology | Purpose |
 | --- | --- |
@@ -82,7 +82,7 @@ npm run preview
 
 The build output is generated in `dist/`. Opening the source `index.html` directly with `file://` is not the supported way to run this Vite application.
 
-## Suggested evaluation walkthrough
+## Try the demo
 
 1. Open the home page and explore the restaurant listings.
 2. Use search, category filters, and sorting.
@@ -103,4 +103,3 @@ ChopNow was developed through an iterative workflow involving requirements plann
 
 The development workflow incorporated **Mokel R1** for repository-level implementation and file management, alongside GitHub for version control and Vercel for deployment.
 
-The project is structured to support maintainability, reusable components, and further development.
