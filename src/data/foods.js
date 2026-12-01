@@ -1,0 +1,52 @@
+export const categories = ['All', 'Rice', 'Burgers', 'Pizza', 'Chicken', 'Shawarma', 'Pasta', 'Drinks', 'Desserts'];
+const photos = {
+  rice: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=85',
+  rice2: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&auto=format&fit=crop&q=85',
+  burger: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=85',
+  burger2: 'https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&auto=format&fit=crop&q=85',
+  pizza: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=85',
+  pizza2: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&auto=format&fit=crop&q=85',
+  chicken: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800&auto=format&fit=crop&q=85',
+  chicken2: 'https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&auto=format&fit=crop&q=85',
+  wrap: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?w=800&auto=format&fit=crop&q=85',
+  pasta: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&auto=format&fit=crop&q=85',
+  pasta2: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=800&auto=format&fit=crop&q=85',
+  drink: 'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800&auto=format&fit=crop&q=85',
+  drink2: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=85',
+  dessert: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&auto=format&fit=crop&q=85',
+  dessert2: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&auto=format&fit=crop&q=85'
+};
+const rows = [
+  ['Party Jollof Rice', 'Rice', 'lagos-kitchen', 3800, 'Smoky party-style jollof rice with a rich tomato flavour.', 'rice'],
+  ['Fried Rice Special', 'Rice', 'lagos-kitchen', 4200, 'Colourful vegetable fried rice seasoned to perfection.', 'rice2'],
+  ['Jollof & Chicken Combo', 'Rice', 'lagos-kitchen', 5900, 'A generous serving of jollof rice with grilled chicken.', 'rice'],
+  ['Ofada Rice Bowl', 'Rice', 'lagos-kitchen', 4800, 'Local rice with a delicious pepper sauce.', 'rice2'],
+  ['Coconut Rice', 'Rice', 'lagos-kitchen', 3900, 'Fragrant rice cooked with coconut flavour.', 'rice'],
+  ['Classic Cheeseburger', 'Burgers', 'burger-yard', 5200, 'Beef patty, cheese, lettuce and signature sauce.', 'burger'],
+  ['Double Smash Burger', 'Burgers', 'burger-yard', 6800, 'Two juicy beef patties with melted cheese.', 'burger2'],
+  ['Crispy Chicken Burger', 'Burgers', 'burger-yard', 5400, 'Crispy chicken with crunchy slaw.', 'burger'],
+  ['Spicy Beef Burger', 'Burgers', 'burger-yard', 5900, 'Juicy beef with a fiery pepper sauce.', 'burger2'],
+  ['Loaded Burger Combo', 'Burgers', 'burger-yard', 7600, 'A satisfying burger served with golden fries.', 'burger'],
+  ['Margherita Pizza', 'Pizza', 'pizza-house', 6500, 'Classic tomato, mozzarella and basil pizza.', 'pizza2'],
+  ['Pepperoni Pizza', 'Pizza', 'pizza-house', 7900, 'Cheesy pizza topped with pepperoni slices.', 'pizza'],
+  ['BBQ Chicken Pizza', 'Pizza', 'pizza-house', 8200, 'Grilled chicken, smoky barbecue sauce and cheese.', 'pizza'],
+  ['Veggie Supreme Pizza', 'Pizza', 'pizza-house', 6900, 'A colourful mix of vegetables and mozzarella.', 'pizza2'],
+  ['Four Cheese Pizza', 'Pizza', 'pizza-house', 8500, 'Rich and creamy pizza with a blend of cheeses.', 'pizza'],
+  ['Flame-Grilled Chicken', 'Chicken', 'grill-republic', 6500, 'Tender chicken grilled with house spices.', 'chicken'],
+  ['Hot Wings', 'Chicken', 'grill-republic', 4800, 'Chicken wings coated in a spicy glaze.', 'chicken2'],
+  ['BBQ Chicken Platter', 'Chicken', 'grill-republic', 8200, 'A generous platter of smoky barbecue chicken.', 'chicken'],
+  ['Crispy Chicken Strips', 'Chicken', 'grill-republic', 4300, 'Golden chicken strips with dipping sauce.', 'chicken2'],
+  ['Grilled Chicken & Fries', 'Chicken', 'grill-republic', 7100, 'Juicy grilled chicken served with fries.', 'chicken'],
+  ['Classic Chicken Shawarma', 'Shawarma', 'wrap-corner', 4400, 'Seasoned chicken, vegetables and creamy sauce.', 'wrap'],
+  ['Beef Shawarma', 'Shawarma', 'wrap-corner', 4900, 'Tender beef strips wrapped with fresh vegetables.', 'wrap'],
+  ['Mixed Shawarma', 'Shawarma', 'wrap-corner', 5600, 'Chicken and beef in a toasted wrap.', 'wrap'],
+  ['Creamy Alfredo Pasta', 'Pasta', 'wrap-corner', 5800, 'Pasta tossed in a rich creamy sauce.', 'pasta'],
+  ['Spicy Tomato Pasta', 'Pasta', 'wrap-corner', 5100, 'Pasta with a vibrant tomato and pepper sauce.', 'pasta2'],
+  ['Chocolate Brownie', 'Desserts', 'sweet-spot', 3200, 'Rich chocolate brownie for a sweet finish.', 'dessert'],
+  ['Strawberry Cheesecake', 'Desserts', 'sweet-spot', 3900, 'Creamy cheesecake with strawberry flavour.', 'dessert2'],
+  ['Vanilla Ice Cream', 'Desserts', 'sweet-spot', 2500, 'Smooth and creamy vanilla ice cream.', 'dessert'],
+  ['Fresh Fruit Smoothie', 'Drinks', 'sweet-spot', 2800, 'A refreshing blend of seasonal fruit.', 'drink'],
+  ['Chilled Lemonade', 'Drinks', 'sweet-spot', 1900, 'Fresh, zesty lemonade served chilled.', 'drink2']
+];
+export const foods = rows.map(([name, category, restaurantId, price, description, photo], index) => ({ id: `food-${index + 1}`, name, category, restaurantId, price, description, image: photos[photo], rating: Number((4.5 + (index % 5) * 0.1).toFixed(1)), popular: index % 6 === 0 }));
+export const extras = [ { id: 'cheese', name: 'Extra cheese', price: 700 }, { id: 'chicken', name: 'Extra chicken', price: 1500 }, { id: 'sauce', name: 'Extra sauce', price: 400 }, { id: 'protein', name: 'Extra protein', price: 1800 } ];
