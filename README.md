@@ -97,13 +97,18 @@ The build output is generated in `dist/`. Opening the source `index.html` direct
 
 This project is a **demonstration**, not an operational delivery service. Restaurants and menu items are fictional. Checkout does **not** charge a card or contact a payment gateway. Order tracking is simulated; no actual restaurant order or delivery occurs. There is no production backend, user authentication, or shared database. Local data belongs to the browser/device used. Food images are loaded from Unsplash and require internet connectivity.
 
-## Image credits
+## Resources and credits
 
 Food and restaurant photographs are sourced from [Unsplash](https://unsplash.com/). Thank you to the photographers and contributors whose work is used in this demonstration.
 
-The image URLs used in the application are listed in [`src/data/foods.js`](src/data/foods.js) and [`src/data/restaurants.js`](src/data/restaurants.js). Individual photographer names have not been verified, so no photographer-specific attribution is claimed here.
+The image URLs used in the application, including the hero background photograph in `src/index.css`, can be found in [`src/data/foods.js`](src/data/foods.js) and [`src/data/restaurants.js`](src/data/restaurants.js), as well as [`src/index.css`](src/index.css). Individual photographer names have not been verified, so no photographer-specific attribution is claimed here.
 
 Images remain the property of their respective creators and are subject to the [Unsplash License](https://unsplash.com/license). Attribution is appreciated under that license.
+
+- **Typography:** [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans), loaded through [Google Fonts](https://fonts.google.com/) in `index.html` and `src/index.css`.
+- **Icons:** [Lucide](https://lucide.dev/) through the `lucide-react` package.
+- **UI framework and build tooling:** [React](https://react.dev/), [React Router](https://reactrouter.com/), and [Vite](https://vite.dev/).
+- **Hosting and source control:** [Vercel](https://vercel.com/) and [GitHub](https://github.com/).
 
 ## Development process
 
