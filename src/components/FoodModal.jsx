@@ -10,6 +10,8 @@ export default function FoodModal({ food, onClose }) {
   const [instructions, setInstructions] = useState('');
   const { addToCart } = useCart();
   const dialogRef = useRef(null);
+  const onCloseRef = useRef(onClose);
+  useEffect(() => { onCloseRef.current = onClose; }, [onClose]);
 
   useEffect(() => {
     if (!food) return;
